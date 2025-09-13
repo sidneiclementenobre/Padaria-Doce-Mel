@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Seletores css / *global /.class / tag / #nome do id */
+
+#cabeçalho {
+    background-color: bisque;
+    padding: 20px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+}
+
+header ul {
+    list-style: none;
+    /*propriedade que coloca os itens filhos um ao lado do outro*/
+    display: flex;
+    /*justify-content alinha no eixo da largura*/
+    /*espace-around espaço entre os elementos/tags*/
+    /*justify-content: space around*/
+    justify-content: space-between;
+    /*space-between espaço entre os elementos*/
+    /*justify-content: center*/
+    width: 600px;
+    height: 50px;
+    /*ajusta no eixo da altura*/
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: chocolate;
+}
+
+/* pseudo-classe define um estado especial a um elemento */
+/* :hover quando o mouse passa/ :active quando o elemento esta clicado */
+a:hover {
+    background-color: brown;
+    color: azure;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+nav {
+    justify-content: center;
+    display: flex;
+}
+
+#produtos {
+    padding: 30px;
+    text-align: center;
+}
+
+.container-pai {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 60vh;
+}
+
+.container-pai div {
+    height: 20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    box-shadow: 5px 5px 10px gray;
+    padding: 20px;
+}
+
+button {
+    background-color: darkgoldenrod;
+    border: none;
+    color: white;
+    padding: 10px 0;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkorange;
+}
+
+footer {
+    background-color:gray;
+    text-align: center;
+}
+/*
+@media(max-width: 768px) {
+    body{
+        background-color: blue;
+    }
+    .grid-filmes{
+    } grid-template-columns: repeat(2, 1fr);
+
+    main {
+        height: auto;
+    }
+
+
+}
+
+@media(max-width: 535px) {
+    .grid-filmes{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    img{
+        max-width: 350px;
+    }
+}
+
+
+--------------------------------------------
+img {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 15px;
+    border: solid 1px;
+}
+
+
+
+
